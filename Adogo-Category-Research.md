@@ -1,1 +1,1 @@
-Welcome to the mydoc wiki!
+## Adogo Category Research
