@@ -1,9 +1,9 @@
 ### Adogo Category Research
 
-**Abstract**
+**Abstract**  
 study category of good and service
 
-**Goals**
+**Goals**  
 Collecting a complete list of category
 Reorganizing the categories
 Extract noun and verb from the list
